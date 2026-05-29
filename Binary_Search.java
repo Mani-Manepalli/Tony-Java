@@ -4,6 +4,7 @@ public class Binary_Search {
         int arr[] = { 1, 2, 3, 4, 5 };
         bs(target, arr);
     }
+
     public static void bs(int x, int arr[]) {
         int low = 0;
         int high = arr.length - 1;
@@ -12,6 +13,7 @@ public class Binary_Search {
             int mid = (low + high) / 2;
             if (x == arr[mid]) {
                 System.out.println("Element found at index " + mid + " Successfully!");
+
                 found = 1;
                 break;
             } else if (arr[mid] < x) {
